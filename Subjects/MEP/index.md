@@ -1,7 +1,7 @@
 # MEP
 ![image](https://github.com/user-attachments/assets/5296fa45-1a01-4ef2-85b2-de3c335ed6fe)
 
-*As a MEP consultant, you will work on building services and building energy.  Your purpose is to ensure low energy consumption and good indoor climate concerning both thermal and atmospheric air quality as well as day lighting conditions.*
+*As a MEP consultant,   you will work on building services and building energy.  Your purpose is to ensure low energy consumption and good indoor climate concerning both thermal and atmospheric air quality as well as day lighting conditions.*
 
 Your task as MEP consultant is to define the technical design parameters of the building and ensure integration in the overall design together with the other consultants. Your main input is making design concepts for daylighting, heating, cooling and ventilation that fits with the needs and requirements of the other subjects. You will make different alternative solutions that takes into account the dynamic nature of a design process. Your input deeply impacts
 
