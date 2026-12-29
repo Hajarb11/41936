@@ -62,7 +62,7 @@ This builds on the Part C client report and is written for the client. Re-read t
 | 04 BEATS | All BEATS together, and in relevant places in the report. Combine them with other data to give a quick overview. Could include an overview axonometric drawing |
 | 05 Site | Site issues, campus and transport links, material flows, access and waste, placement and orientation (especially daylight), daylight on each facade, wind, soil conditions, connections to other buildings |
 | 06 Existing building | Existing plans, drawings and foundations. Before and after drawings. [Reuse](#reuse-in-part-d) of building and components |
-| 07 Proposed building | Architectural concept. What is new, kept and removed, and why. Colour-coded section, floor types, height and occupants. The interdisciplinary decisions that drove each change |
+| 07 Proposed building | Architectural concept. What is new, kept and removed, and why. Colour-coded section, floor types, height and occupants. The interdisciplinary decisions that drove each change, with analysis of and reflection on each design stage |
 | 08 Floors | Office floors, desks per floor, student areas and how they relate to the offices. Floor build-up, perhaps with a section |
 | 09 Spaces | Visualisations, plans and short texts, from an interdisciplinary perspective: offices, auditorium, entrance and atrium |
 | 10 Structure | Existing systems, floor plan, total loads, components, geotechnical, fire safety, structural concept, highlights, and foundation design. Show how structure supports the other disciplines |
@@ -96,7 +96,7 @@ Each consultancy delivers one report, some days before the final presentation, s
 Follow the [BIM rules](/Assignments/index.md#bim). In addition:
 
 * Upload the model to Speckle or Catenda, and the VR model to Revizto.
-* Model the entire building at Dikon LOD 300, and one floor at LOD 325. We suggest all disciplines detail the same floor.
+* Model the entire building at Dikon LOD 300, and one floor at LOD 325. We suggest all disciplines detail the same floor. All disciplines model with interoperability and coordination as the first rule, and help each other if needed.
 * Export all desks as IfcFurniture or IfcFurnitureType with the type DESK. Otherwise we cannot count them for the KPI.
 
 ### D4 Presentation
