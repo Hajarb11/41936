@@ -1,37 +1,79 @@
-# Tools
+# Tools and guides
+
 ```{toctree}
 :hidden:
-:glob:
-*
-*/index
+BEATS/index
+DGNBLite
+/Workflows/BenchmarkingValues
+DesignGrid
+/Workflows/Revit
+/Workflows/Speckle
+/Workflows/CatendaHub
+/Workflows/Clashdetection
+/Workflows/IFC4X3Export
+ABD-IDS
+/Workflows/BIMRequirements
+/Workflows/Rhino.Inside.Revit
+LCArules
+LCAInTheBuiltEnvironment/index
+LCAOptimizationAndCollaboration/index
+/Workflows/LCAbyg
+/Workflows/SimaPro
+LCA
+Sigma
+/Workflows/ConstructionSchedule
+/Workflows/IDAICE
 ```
-These are some of the tools we use in this course.
 
-## [BEATS](BEATS/index.md)
-These are the metrics alongside your KPIs that are to be tracked.
+All tools and step-by-step guides are here, grouped by what you want to do.
 
-## [DGNB Lite](DGNBLite.md)
-We have used a simplified version of the DGNB schema we call DGNB lite for the last 3 years, this year we will update this to align with DGNB 2025.
+## Track your project
 
-## [DesignGrid](DesignGrid.md)
-The design grid / Design Matrix
+| Guide | What it is for |
+|---|---|
+| [BEATS](BEATS/index.md) | The metrics you track alongside your KPIs |
+| [DGNB Lite](DGNBLite.md) | The simplified version of DGNB used in this course |
+| [Benchmarking values](/Workflows/BenchmarkingValues.md) | The values required for Part C |
 
-## [LCA Guide](LCAInTheBuiltEnvironment/index.md)
-LCA in the built environment guide for Advanced Building Design Course focused on transformation. 
+## Design together
 
-## [LCA Rules](LCArules.md)
-LCA guide for what to include and exclude in your LCA calculations for both LCA-lite ( a course standardized version) and LCA
+| Guide | What it is for |
+|---|---|
+| [Design grid](DesignGrid.md) | A simple framework for designing and analysing the building across disciplines |
+| [Revit](/Workflows/Revit.md) | Different ways to collaborate on Revit models |
+| [Speckle](/Workflows/Speckle.md) | Sharing models between different software |
+| [Catenda](/Workflows/CatendaHub.md) | Managing issues and viewing models in one place |
+| [Clash detection](/Workflows/Clashdetection.md) | Finding and resolving clashes with Revit, Revizto or Navisworks |
 
-## [LCA Optimization and Collaboration](LCAOptimizationAndCollaboration/index.md)
-LCA guide emphasizes the essential role of interdisciplinary collaboration and project optimization in reducing the environmental impact of building projects. The page examines how each major discipline on a project team contributes to a more sustainable project design from the earliest conceptual phase (Phase A) through to the final tender design stage (Phase D).
+## BIM and IFC
 
-## [Sigma](Sigma.md)
-Cost calculation guide for Advanced Building Design Course.
+| Guide | What it is for |
+|---|---|
+| [IFC 4X3 export](/Workflows/IFC4X3Export.md) | Setting up your IFC export |
+| [IDS](ABD-IDS.md) | Defining what information your BIM models need at each stage |
+| [Graph from a BIM model](/Workflows/BIMRequirements.md) | Requirements for generating a graph of the spaces, for Architecture |
+| [Rhino.Inside.Revit](/Workflows/Rhino.Inside.Revit.md) | Coming soon |
 
-## [IDS](ABD-IDS.md)
-We use IDS to help us define what information needs to be in your BIM models at each stage of the project.
+## LCA
 
+| Guide | What it is for |
+|---|---|
+| [LCA rules](LCArules.md) | What to include and exclude in your LCA calculations |
+| [LCA in the built environment](LCAInTheBuiltEnvironment/index.md) | Background, legislation, LCA tools and circular economy |
+| [LCA optimisation and collaboration](LCAOptimizationAndCollaboration/index.md) | How each discipline helps to reduce the environmental impact, from Part A to Part D |
+| [LCAbyg](/Workflows/LCAbyg.md) | A full example of an LCA calculation |
+| [SimaPro](/Workflows/SimaPro.md) | Coming soon |
+| [LCA for renovated buildings](LCA.md) | Outdated since 2025 |
 
+## Cost and construction
 
-## [LCA](LCA.md)
-(outdated) LCA guide for Advanced Building Design Course. 
+| Guide | What it is for |
+|---|---|
+| [Sigma](Sigma.md) | Quantity take-off and cost estimates |
+| [Construction schedule](/Workflows/ConstructionSchedule.md) | A simplified construction schedule. Related to DGNB: it is part of DGNB Lite PRO5.5 |
+
+## Indoor climate and energy
+
+| Guide | What it is for |
+|---|---|
+| [IDA ICE](/Workflows/IDAICE.md) | Simulating indoor climate and energy |

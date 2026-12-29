@@ -3,9 +3,9 @@
 | Project stage | DGNB-lite indicator | Criteria | Responsible subject | Total points |
 |-------|----|---------|--------|--------|
 | B-C   | ENV 1.1 | Building Life Cycle Assessment        | MAT | 350pts |
-| C     | ENV 1.2 | Sustainable resource use              | ARCH | 50pts |
+| C     | ENV 1.2 | Sustainable resource use              | MAT | 50pts |
 | C     | ENV 1.3 | Primary energy need and degree covered by renewable energy | MEP | 50pts |
-| C     | ENV 1.4 | Water use and wastewater reduction    | MEP | 50pts |
+| C     | ENV 1.4 | Water use and wastewater reduction    | GEO | 50pts |
 | C     | ECO 2.1 | Flexibility and adaptability          | ARCH | 150pts |
 | C     | ECO 2.2 | LCC and continues cost estimation     | PM/ICT | 200pts |
 | C     | ECO 2.3 | Commercial access                     | ARCH | 150pts |
@@ -46,7 +46,7 @@ The points in DGNB-lite might not follow the actual DGNB document, for example s
 
 * **Silver:** Scoring an overall 50% with each topic scoring at least 35%
 
-The maximum possible point of DGNB-lite is 2200, which gives 1760, 1430, 1100 and 770 threshold points respectively for each level. You can arrange freely which DGNB criteria you acquire the points from. A final audit will be carried out at the end of Part C to validate and decide your DGNB-lite level.
+The maximum possible point of DGNB-lite is 2200, which gives 1760, 1430 and 1100 threshold points respectively for each level. You can arrange freely which DGNB criteria you acquire the points from. A final audit will be carried out at the end of Part C to validate and decide your DGNB-lite level.
 
 ## Grading instruction
 If there are levels in a DGNB criteria, you can get the point of the highest level you achieve. If there is a ‘+’ sign in the possible point, you can get accumulated points when you achieve more than one criteria. Otherwise, everything in the criteria has to be completed in order to get the point for that criteria.
@@ -78,7 +78,7 @@ All models, diagrams, figures and drawings should be clearly labelled, with clea
 
 ### ENV1.2 - Sustainable resource use (C)              Points total: 50pts
 
-* _Evidence: Arch Part C_
+* _Evidence: MAT Part C_
 
 In the future we will focus on more resource categories but this year we focus on timber. All wood used in the building process is considered in this criterium both in the finished building and
 during the construction process, including wood panels, HDF.exc to shield of the building site or used in onsite moulds.
@@ -96,7 +96,7 @@ Degree of the building's energy need covered or supplied by renewable energy sou
 
 ### ENV1.4 – Water use and wastewater reduction (C)            Points total: 50pts
 
-* _Evidence MEP Part C_
+* _Evidence GEO Part C_
 
 Despite the plentiful supply of water in Denmark, there is an increased need for drinking water of high quality. At the same time, treatment of waste water at the plant, is costly. Reduction and separation of gray and blue water is therefore perferred as well as innovations and solutions that recirculate or reduces the water used and wastewater (graywater) discharge of the building.
 
