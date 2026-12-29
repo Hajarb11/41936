@@ -134,7 +134,7 @@ The sections you lead and support are in the [Part D client report](/Assignments
 
 #### D Consultant Report
 
-Continue the Part C report with more detail. It describes the work done to develop a preliminary design.
+Continue the Part C report with more detail. It describes the work done to develop a preliminary design, collaborate with the other specialists, integrate the requirements, explore alternatives, and justify and defend your design decisions
 
 * General spatial coordination, and detailed coordination on two different storeys
 * The revised ICT contract
