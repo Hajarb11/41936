@@ -1,266 +1,204 @@
-# Project
+# Project and client brief
 
 ```{toctree}
 :hidden:
-:glob:
-*
-*/index
+PreviousProjects
 ```
-
 
 ![image](https://github.com/user-attachments/assets/369ea55f-ce3f-4ddb-bc0f-ffc8593ae6c5)
 [AART](https://aart.dk/projekter/dtu-bygning-208)'s renovation of Building 208
 
-## Project Requirements 2026
+## At a glance
 
-The ABD course has run since 2007 and since 2019 has mostly repeated the same project resulting in:
+```{list-table}
+:header-rows: 0
+:widths: 25 75
 
-* Building 313 - 59 buildings
-* Building 308 - 7 buildings
-* Building 115 - 6 buildings
-* Building 304 - 3 buildings
+* - **Project**
+  - Transform an existing DTU building into DTU Fri, a department-free place to work together
+* - **Year**
+  - 2027
+* - **Site**
+  - DTU Lyngby Campus
+* - **Buildings**
+  - Building 308 and one more: **To be filled in by the course team**
+* - **Maximum height**
+  - 27 m
+* - **Maximum area**
+  - 10,000 m2 in total. In Building 308, no floor above 2,500 m2 GFA
+* - **Part of the grade**
+  - 1/3, including any requirements the client adds during the project
+```
 
-* Total = 75 Comparable Buildings
+## Client and vision
 
-This has been great for developing a unique data set of common comparable buildings, that we can use to better understand and improve our interdisciplinary design experiences. Since 2025 we have choose from different projects and their briefs will be set by emerging societal needs. This year's brief responds in part to recommendations from previous students that the course should focus on:
-* The realtionship between architecture and MEP
+The client is an anonymous benefactor and former DTU student, who has been very successful in deep tech development and investment since leaving.
+
+At an alumni event, the client remembered how much they enjoyed meeting people with different interests and backgrounds. Buildings on campus tend to separate researchers and students, and divide researchers into departments. This led to a simple vision:
+
+> We need to take an ordinary DTU building and 'undiscipline' it, we need to make it department free, a place where students or researchers could book space to work together on specific projects and meet for weeks not hours. **This building will be called DTU Fri**.
+
+The building houses both the existing departmental accommodation and DTU Fri. DTU Fri has no faculty or administration, only an online service where project space can be booked ad hoc or in advance.
+
+### Why this project
+
+DTU's growth creates a need for new space, balanced with maintaining and renovating existing buildings. Analyses show a need for 33,000 new m2 over the next 10 to 15 years, and your project provides a small part. This brief also responds to earlier students, who asked the course to focus on:
+
+* The relationship between architecture and MEP
 * Transformation of existing structures
-* Shifting mindset from students to consultants.
-* Reuse / circularity of materials
-* Benchmarking sustainability 
+* Shifting mindset from student to consultant
+* Reuse and circularity of materials
+* Benchmarking sustainability
 
-Your building and your design process should be agile and prepared for change - neither should be surprised by it. Neither should be too precious, the best results are rarely obtained first time. The design of your building should satisfy the following requirements. Remember that Project requirements in this course justify 1/3 of your grade for the course. This includes the list below AND and any additional requirments introduced by the client through the process.
+### What the client wants to know
 
-## The Project
+* Which building should be transformed, and how?
+* How much will it cost?
+* How can the additional accommodation be added with minimal kg CO2 eq per user?
+* How can every discipline show innovative and interdisciplinary solutions?
 
-DTU's expected growth and strategic investment in research, education and innovation creates a need for new buildings, which should be balanced alongside its maintenance and renovation of its existing building stock. Capacity analyses have shown a need for 33.000 new sqm over the next 10-15 years. your project will only provide a small part of the required future capacity. You will focus on one existing building on campus, Building 308. All options have the same brief of accomodation. However they will be compared against each other in terms of sustainbility, cost and time etc.
+### Working with the client
 
-## The Client
+* The client has ultimate control of the design, and may change the requirements during the process. A parametric approach helps you adapt.
+* The client pays each team by invoice when a stage is completed satisfactorily, and writes a feedback letter after each stage.
+* The client has many other projects, so keep them in the loop by reporting on the KPIs.
+* Only the course responsible may talk with the client. Send questions through them before the stage ends.
+* The client does not have all the answers. Interview representative groups of staff and students, and show the evidence in your reports. PMs coordinate and share these requirements, so that the same groups are not asked many times.
 
-Buildings on Campus tend to seperate researchers and students and divied the researchers into to (mostly) disciplinary departments. The client used to be a DTU reseracher before quitting and launching a hugely successful start up. They recently returned for an almuni event and remembering how much they enjoyed the opportunity to meet people with different interests from different backgrounds at DTU and wondered on the travel home how to do better support on campus collaboration. They came up wiht the following simple vision, that you are being asked to execute.
+## KPIs
 
->  We need to take an ordinary DTU building and 'undiscipline' it, we need to make it department free, a place where students or reserachers could book space to work together on specific projects and meet for weeks not hours. **This building will be called DTU Fri**.
+In week 1, after the teams have formed, each team chooses its level for every KPI from the list below, using the [points](#points) it got. The KPIs describe the values of the team, and every discipline makes decisions that support them.
 
-The client intends to make a donation to DTU to enable this project, however they have lots of other projects and are aware that they can easily become distracted. Therefore, it is essential that they be 'kept in the loop' with the project by the teams reporting on the following KPIs throughout the project.
+| KPI | What it measures |
+|---|---|
+| 01 Total desks | The number of permanent desks in the building |
+| 02 DGNB Lite level | Your team decides the level: Silver, Gold or Platinum. See [DGNB Lite](/Tools/DGNBLite.md) |
+| 03 LCA per user | Total GWP of the building / permanent desks (KPI 01) / 50 years |
+| 04 Construction cost | The cost level your team chooses. See [what to include](/Subjects/PM-ICT/index.md#cost). Work out facility management too, but leave it out of the final cost |
 
-## 4 Project KPIs (Key Performance Indicators)
+Example for KPI 03, from Team 06 in Part C: 1,119,676 kg CO2-eq / 306 users / 50 years = 73 kg CO2-eq/user/year.
 
->This is the engine of the course. These can be combined with other figures to provide an overview of your Team's progress.
+### Points
 
-In this first session of the course you will be introduced to your teachers and meet with the other members of your subject. You will be asked to divide into groups and to consider what is important for your subject group / company.  
+Each team has a number of points, depending on how many it got in the team selection, and chooses how to spend them.
 
-In week 1 of the project, the PMs set their KPIs to describe the values of the team, the other subjects can then bid to be part of these teams based on the values. In your subjects you will be expected to make subject specific decisions that support the stated (KPI) values of your team. 
+| | 1 point | 3 points | 5 points |
+|---|---|---|---|
+| Permanent desks | 400 | 300 | 200 |
+| DGNB Lite level | Platinum | Gold | Silver |
+| LCA per user (kg CO2-eq/user/year) | 60 | 80 | 100 |
+| Construction cost, without facility management (DKK/m2) | 25,000 | 30,000 | 35,000 |
 
-### 01: Total Desks
-The total number of *permanant desks* in your building.
+For example, a small, expensive, sustainable building: 80 kg CO2-eq (3 points) + 35,000 DKK/m2 (5 points) + Platinum (1 point) + 400 desks (1 point) = 10 points.
 
-### 02: DGNB Lite Level
-DTU wants B308 to achieve a DGNB certification at minimum DGNB ‘Lite’ Gold level. Please see the seperate [DGNB Lite schema](/Tools) for details, that contains a reduced set of criteria for you to achieve each week. We have reduced the criteria and adjusted the points so that LCA for instance gains greater importance. The ‘level’ will be decided by your PM.
+## Site and existing buildings
 
-### 03: LCA / user
-```{information}
-This calculation was updated on 01-06-2026 and should be used from Part D 2026 onwards
-```
-It is essential that all consultants keep a close eye on the LCA for the elements and systems they are responsible for. The equation is
-
-> PI03 = GWP / users / years
-
-where
-
-* GWP = the GWP for the total building.
-* User = The number of *permanant desks* in the offices [KPI01]
-* Years = 50 years (the number of years in our scope).
-
-See Team 06 Part C for example.
-
-1119676 kg CO2-eq / 306 user / 50 years = 72 kg CO2-eq/user/year
-
-### 04: Construction cost
-The construction cost level is decided by your PM. Refer to the [PM consultant instructions](/Subjects/PM) for what to include in costs. 
-
-### Points allocation
-
-```{information}
-This LCA/User calculation was updated on 11-06-2026 and should be used from Part D 2026 onwards
-```
-
-|                           | 1 pts    | 3 pts   | 5 pts   |
-|---------------------------|----------|---------|---------|
-| Perm. desk space          | 400      | 300     | 200     |
-| DGNB Lite Level           | Platinum | Gold    | Silver  |
-| LCA / user (CO2kgeq/User/Year) | 60       | 80      | 100     |
-| Construction & Facility Management Cost(dkk/m2)| 25.000   | 30.000  | 35.000  |
-
-
-In the [first session](/Schedule/index.md#week-01---part-a) (PM Only): If you are in PM decide on the KPI values and make a describe these in the provided form. Each team has a number of points depending on how many points they got from their team selection and has to choose how to spend them on KPIs. For example, if we wanted to do a small expensive sustainable building quickly we could choose:
-
-> 80 (CO2eq/desk/year) (3 point) + 35.000DKK/M2 (5 pt) + platinum (1 point) + 400 desks (1 point) = 10 Points
-
-
-## The Site
 ![image](https://github.com/user-attachments/assets/b4940d8a-18dc-45a0-a71b-71547deae4f2)
-Overview of the current and previous building sites on DTU Lyngby Campus.
+Current and previous building sites on DTU Lyngby Campus.
 
-The site of the project is DTU Lyngby Campus. 
-
-### Site Boundary 
-The site boundary should be the same as the existing building.
-
-## The Building
-Your team should develop a design to renovate building 308. It should be:
-* inviting, encourage inclusion and follow Universal Design Principles.
-* designed for multiple users who will share arrival areas and a number of facilities.
-* 'non' disciplinary / undisciplined, supporting interdisciplinarity, creativity, discovery and collaboration.
-
-and provide:
-* research, teaching and contemplation facilities where researchers, employees and students can thrive.
-* flexible multi tenancy office floors for researchers with a mix of open and closed plan working areas
-* a 'DTU feeling'.
-* a strong connection to the rest of the campus
-  
-You should choose one of the following buildings to renovate.
+The site boundary is the same as the existing building. Compare options on sustainability and cost. All options have the same brief.
 
 ### Building 308
+
 ![image](https://github.com/user-attachments/assets/c3d23453-3d4c-478f-b255-17ca1d9185f4)
 
-Current GFA Gross (4.684 m2) Net (4.320 m2)
-* More complex renovation (space plan) but less floors requied on top.
+```{list-table}
+:header-rows: 0
+:widths: 25 75
 
-### R1: Height limit 27 m
-
-**The ultimate height for this year will be 27m (nothing above but air).** This has been _reduced_ from previous years to be _more realistic_ and align to the municipality's plan and DTU Campus plan. Check [beats] 1 and 12 for extra information that has to be taken into account. 
-
-## Floors
-
-### F01: GFA
-The total building should not exceed 10000m2.
-* No floor in building 308 can have a GFA greater than 2500m2.
-
-Balconies are permitted and they are not included in the GFA (gross floor area).
-
-### F02: Office Floor(s) 
-
-The office floor should feature maximum flexibility to support multi-tenant occupation. The designs should support both open plan offices and cellular offices for up to six persons, not necessarily at the same time. Each office floor shall have minimum three small meeting rooms. These rooms blur that you could book for a week rather than just an hour or so like a meeting room, they are a space for people to come together from different disciplines to solve specific.
-
-One plan would be for traditional cellular office.
-
-**The offices needs to provide the desks promised in your user KPI**
-
-### F03: Floor to floor height
-This needs to be carefully considered.
-
-### F04: Underground floors
-If you have chosen building 304 and you are demolishing it then you must have a minimum of 1 floor of basement. This should support the underground building services requirements and storage.
-* Existing basement function does not need to be retained and can be replaced, eg. MEP room, bicycle parking, etc. 
-* Existing connections to other DTU buildings must be retained.
-
-
-### F05: Public top floor 
-The building must have an accessible top floor including:
-* Shared herb / vegetable
-* Greenhouses
-* Place to enjoy the sun / observe the stars
-
-### F06: Public ground floor 
-
-The building must have a mostly public ground floor including reception area to serve the auditorium and will also be the centre of security monitoring and access control. The division between public and 'private' DTU areas should be clear.
-
-## Spaces
-
-Your proposal must include the following spaces.
-
-### S01: Auditorium (200 people) 
-
-The building must include an auditorium. The auditorium should be completely or partly located inside the building. This should be your 'perfect auditorium' what would that be like? Make sure that both the presenter and the audience are physically and acoustically confortable etc. Please pay special attention to make sure that no one needs to 'twist their nexk' to see the presenter or the screen. Can the room also be used for other functions - if so what?
-
-```{note}
-The existing auditorium can be converted to house the 200 capacity auditorium.
-Multi use space can replace an existing auditorium if that multi use space can also be an auditorium.
-In both cases it must not result in a total reduction of more than 20% of the existing capacity.
+* - **Existing area**
+  - 4,684 m2 gross, 4,320 m2 net
+* - **Character**
+  - More complex renovation of the space plan, but fewer floors required on top
+* - **Maximum floor area**
+  - 2,500 m2 GFA per floor
 ```
 
-### S02: Multipurpose space
-The building must include multipurpose space:
-* 250 m2 area
-* 6m high
-* Uninterupted by columns
-* With access for a small forklift
+### Second building
 
-### S03: Café facilities 
-The building must include a café for minimum 50 persons. Consider what facilities need to be offered by the café.
-* This is a place to go and get 'good' coffee.
-* This is a place to meet informally, a variety of seating options should be included - think where the 'best seats are'?
-* Does this have a good view?
+```{list-table}
+:header-rows: 0
+:widths: 25 75
 
-### S04:Materials Library
+* - **Building**
+  - **To be filled in by the course team**
+* - **Existing area**
+  - **To be filled in by the course team**
+* - **Character**
+  - **To be filled in by the course team**
+* - **Maximum floor area**
+  - **To be filled in by the course team**
+```
+
+## Required floors and spaces
+
+The building should:
+
+* Be inviting, encourage inclusion and follow Universal Design principles
+* Suit multiple users who share arrival areas and facilities
+* Be undisciplined, supporting interdisciplinarity, creativity, discovery and collaboration
+* Provide research, teaching and contemplation facilities where researchers, employees and students can thrive
+* Have a "DTU feeling" and a strong connection to the rest of the campus
+
+Your design and process should be ready for change. The best results are rarely obtained the first time.
+
+### Building limits
+
+| Requirement | Details |
+|---|---|
+| R1 Height | 27 m, with nothing above but air. This follows the municipality's plan and the DTU Campus plan. See the [BEATS](/Tools/BEATS/index.md) for floor to floor height and total height |
+| F01 Area | Maximum 10,000 m2 GFA. Balconies are permitted and not included |
+
+### Floors
+
+| Floor | Requirement |
+|---|---|
+| F02 Office floors | Flexible for several tenants, with open plan offices and cellular offices for up to six people, not necessarily at the same time. One plan would show a traditional cellular office. At least three small meeting rooms per office floor, which can be booked for a week. Must provide the desks promised in your KPI |
+| F03 Floor to floor height | Consider carefully |
+| F04 Underground floors | Existing basement functions can be replaced, for example with an MEP room or bicycle parking. Existing connections to other DTU buildings must be kept |
+| F05 Public top floor | Accessible, with a shared herb and vegetable garden, greenhouses, and a place to enjoy the sun and stars |
+| F06 Public ground floor | Mostly public, with a reception that serves the auditorium and is the centre of security monitoring and access control. Clear division between public and private areas |
+
+### Spaces
+
+| Space | Requirement |
+|---|---|
+| S01 Auditorium | 200 people, completely or partly inside the building. Physically and acoustically comfortable for presenter and audience, with no twisted necks. Can it have other functions? You can convert the existing auditorium, or replace it with a multi-use space that also works as one. The existing capacity must not fall by more than 20% |
+| S02 Multipurpose space | 250 m2, 6 m high, no columns, with access for a small forklift |
+| S03 Café | At least 50 people, with good coffee and a variety of seating for informal meetings. Where are the best seats, and do they have a good view? |
+| S04 Materials library | 100 m2, with shelves, drawers and a system to borrow materials. Consider how to classify them to support better, more sustainable buildings |
+| S05 Meeting rooms | 1 for 25 people, 5 for 15 people, 6 for 6 people |
+| S06 Soundproof booths | 5 on each office and student floor, for 1 or 2 people |
+| S07 Student area | Think about what kind of spaces you like |
+| S08 Atrium | Visually connected to the foyer, so that people can understand the inside of the building. Your team decides the size |
+| F09 Bicycle parking | 1 space per 25 m2 built, with an attractive route for cyclists |
 
 ![image](https://github.com/user-attachments/assets/694d729f-7ba5-4412-b285-7a74024a242f)
-[Materials Research Centre](https://www.fosterandpartners.com/people/teams/materials-research-centre), Foster and Partners
+Inspiration for S04: [Materials Research Centre](https://www.fosterandpartners.com/people/teams/materials-research-centre), Foster and Partners
 
-* 100m2 to include shelves and draws and a system to 'borrow' materials.
-* Consider how the materials in the library should be classified / ordered to support the design of better, more sustainable buildings.
-
-### S05: Meeting rooms
-
-* 1 x 25 people
-* 5 x 15 people
-* 6 x 6 people
-
-### S06: Soundproof Office Booth
-5 booth per office and student floors for 1-2 person.
-
-### S07: Student Area 
-Area for students. For this you need to think what kind of spaces you like. 
-<!-- including permanent desk spaces - 300. see Beat 14 for details. -->
-
-### S08: Atrium 
 ![image](https://github.com/user-attachments/assets/5564e87d-59ff-4e14-9722-29762fc65c02)
-Atrium in Building 208 [(AART)](https://aart.dk/en/projects/dtu-bygning-208)
+Inspiration for S08: atrium in Building 208, [AART](https://aart.dk/en/projects/dtu-bygning-208)
 
-The building should include an atrium (visually connected to the foyer) to provide visual understanding of the inside of the building, it is up to your team how high / big this is. 
+## Building code and fire safety
 
-### F09: Bicycle parking spaces (1 bicycle(s) / 25m2 build) 
-You must provide 1 bike parking spaces per 25m2 build. Special attention should be paid to cyclists so that cycle traffic to the buildings will be an attractive option. 
+### C01 Building code
 
-## Construction and Safety requirements
-### C01: Danish Building Code 2018 
-The overall requirement is that the building design meets Danish Building Code from 2018. 
+The design must meet the Danish Building Code from 2018 (BR18).
 
-### C02: Fire Safety
-Fire requirements for all teams: 
+### C02 Fire safety
 
-* Max 25 m escape routes 
-* 2 staircases out to the free! 
-* 120 cm free width door 
-* Staircase 1 m minimum width 
-* Pressurized staircase (space for it) 
-* Space for sprinkler, sprinkler needed 
-* Raising pipes 
-* Rescue elevator 
+* Escape routes of maximum 25 m
+* 2 staircases leading outside
+* Doors with 120 cm free width
+* Staircases at least 1 m wide
+* Pressurised staircase, with space for it
+* Sprinklers, with space for them
+* Rising pipes
+* Rescue elevator
 * No combustible surfaces
 
-  
-<!--  2025 Fire Safety: R120 rating for all structural elements -->
+## Changes during the year
 
-<!-- 2025 
-### Building 304
-![image](https://github.com/user-attachments/assets/a56be984-a5a6-49b0-b181-c7a2454215b0)
-
-Current GFA Gross (1.810 m2) Net (1.623 m2)
-* Some cellular offices but mainly computers
-* The computers will be moved to another location
-* Building could be demolished but materails should be retained.
-* Most suitable project for rebuild
-Requirement: * No floor in building 304 can have a GFA greater than 2000m2.
-
-
-### Building 115
-![image](https://github.com/user-attachments/assets/e1e2e378-0c30-4f28-91c8-9a5a6741ad4d)
-Current GFA Gross (5.736 m2) Net (5.188 m2)
-* Currently used as offices only
-* Needs to be Modernised
-* Improve collaboration
-* Interaction between students and staff
-* Most simple renovation case, but would require more floors on top
-Requirement: * No floor in building 115 can have a GFA greater than 1500m2.
--->
+| Date | Change |
+|---|---|
+| **To be filled in by the course team** | |
