@@ -25,7 +25,7 @@ For DTU Students – 2026 Edition
 * After signing in, go to the **Connectors** tab in the Speckle Web App. 
 * Download and install the connector for your software (e.g.,** Revit, Rhino, Grasshopper**, etc.)
 
-```{info}
+```{note}
 Speckle Manager is deprecated. All connectors are now installed directly from the web app
 ```
 ### 3. Create a Project and Model 

@@ -1,3 +1,3 @@
-## SimaPro
+# SimaPro
 
 Guide coming soon ...

@@ -35,7 +35,7 @@ Each room must include the following attributes:
 
 ### 4. Export to IFC
 
-- Export the model using [IFC 4x3] (https://timmcginley.github.io/41936/Workflows/IFC4X3Export.html) 
+- Export the model using [IFC 4X3](/Workflows/IFC4X3Export.md) 
 
 - Make sure you are using the latest version of the Revit/IFC exporter.
 
@@ -96,8 +96,3 @@ Edges represent:
 ### Graph Visulaization
 To see the graph in the graph viewer, clone the GitHub repository [ABDGraph GitHub repository](https://github.com/rominabarouti/ABDGraph)
  to your computer and follow the instructions in the README to run it locally.
-
-
-
-
-

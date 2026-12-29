@@ -1,6 +1,10 @@
 # Benchmarking 
 ## The list below are the required benchmarking values for Part C
 
+```{important}
+Benchmarking values are not the same as your [KPIs](/Project/index.md#kpis). For example, the benchmarking value "CO2 per workspace" uses the office area, while KPI 03 (LCA per user) uses the total GWP of the whole building.
+```
+
 ## Target KPIs vs Achieved KPIs
 * User
 * DGNB
