@@ -25,13 +25,12 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 * - **June rooms**
   - Introduction day: B341, auditorium 21. Sessions and presentations: B116, auditorium 82. Teams: B116, rooms 16, 18 and 19
 ```
-
-| Part | Weeks (2027) | Hand-in |
-|---|---|---|
-| [A Strategise](/Assignments/A.md) | Weeks 1 to 4, 1 to 22 February | Week 4 |
-| [B Optioneer](/Assignments/B.md) | Weeks 5 to 8, 1 March to 5 April | Week 8 |
-| [C Integrate](/Assignments/C.md) | Weeks 9 to 13, 12 April to 12 May | Week 13 |
-| [D Detail](/Assignments/D.md) | June weeks 1 to 3, 4 to 24 June | June week 3 |
+| Part | Weeks | Dates in 2027 | Due | Jump to |
+|---|---|---|---|---|
+| [A Strategise](/Assignments/A.md) | 1 - 4 | 1 to 22 February | **Sunday 28 February** | [Part A](#part-a) |
+| [B Optioneer](/Assignments/B.md) | 5 - 8 | 1 March to 5 April | **Sunday 11 April** | [Part B](#part-b) |
+| [C Integrate](/Assignments/C.md) | 9 - 13 | 12 April to 12 May | **Monday 17 May** | [Part C](#part-c) |
+| [D Detail](/Assignments/D.md) | June 1 - 3 | 4 to 24 June | **Tuesday 22 June:** reports and models. **Friday 25 June:** presentation file | [Part D](#part-d) |
 
 ## Part A
 
@@ -122,7 +121,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 * Decide who models, who analyses and how you communicate during the day.
 * PMs add information, KPIs and BEATS to [Teams.xlsx](https://dtudk.sharepoint.com/:x:/r/sites/course245955/Delte%20dokumenter/General/Teams.xlsx?d=w67e8ee0b5f9347e3bf9a967ab7ad2236&csf=1&web=1&e=RDGk6S) in MS Teams.
 
-**Hand in:** [Part A](/Assignments/A.md#submission-checklist)
+**Hand in:** [Part A](/Assignments/A.md#submission-checklist), by Sunday 28 February
 
 ## Part B
 
@@ -179,7 +178,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 
 ![Pin-up plan](https://github.com/user-attachments/assets/8286f1c6-b80d-41bb-88d2-7d01f7865732)
 
-**Hand in:** [Part B](/Assignments/B.md#submission-checklist)
+**Hand in:** [Part B](/Assignments/B.md#submission-checklist), by Sunday 11 April
 
 ## Part C
 
@@ -213,7 +212,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 | 13:00 - 14:30 | Discipline rooms | Chief consultant sessions, agreed between the chief consultant and the consultants |
 | 14:00 - 17:00 | Team spaces | Team time |
 
-**Hand in:** [Part C](/Assignments/C.md#submission-checklist). See DTU Learn for the date.
+**Hand in:** [Part C](/Assignments/C.md#submission-checklist), by Monday 17 May
 
 ## Part D
 
