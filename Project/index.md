@@ -96,7 +96,7 @@ For example, a small, expensive, sustainable building: 80 kg CO2-eq (3 points) +
 ![image](https://github.com/user-attachments/assets/b4940d8a-18dc-45a0-a71b-71547deae4f2)
 Current and previous building sites on DTU Lyngby Campus.
 
-The site boundary is the same as the existing building. Compare options on sustainability and cost. All options have the same brief.
+The site boundary is the same as the existing building. All options have the same brief, and are compared in terms of sustainability, cost, time and so on.
 
 ### Building 308
 
@@ -165,7 +165,7 @@ Your design and process should be ready for change. The best results are rarely 
 |---|---|
 | S01 Auditorium | 200 people, completely or partly inside the building. Physically and acoustically comfortable for presenter and audience, with no twisted necks. Can it have other functions? You can convert the existing auditorium, or replace it with a multi-use space that also works as one. The existing capacity must not fall by more than 20% |
 | S02 Multipurpose space | 250 m2, 6 m high, no columns, with access for a small forklift |
-| S03 Café | At least 50 people, with good coffee and a variety of seating for informal meetings. Where are the best seats, and do they have a good view? |
+| S03 Café | At least 50 people, with good coffee and a variety of seating for informal meetings. Consider which facilities the café needs. Where are the best seats, and do they have a good view? |
 | S04 Materials library | 100 m2, with shelves, drawers and a system to borrow materials. Consider how to classify them to support better, more sustainable buildings |
 | S05 Meeting rooms | 1 for 25 people, 5 for 15 people, 6 for 6 people |
 | S06 Soundproof booths | 5 on each office and student floor, for 1 or 2 people |
