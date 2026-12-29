@@ -51,7 +51,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 | 14:40 - 15:00 | Outside | Create companies. Each discipline divides into 12 companies of about 2 people |
 | 15:00 - 15:15 | Outside | Create teams. PMs present their team, then consultants choose in waves by discipline |
 | 15:15 - 15:45 | Outside | Visit the buildings |
-| 16:00 - 16:30 | Your choice | Set team KPIs, get them signed by a TA, sign the research consent form and join your groups on Learn |
+| 16:00 - 16:30 | Your choice | Set team KPIs, get them signed by a TA, and join your groups on Learn |
 | 16:00 - 17:00 | Your choice | Get to know your team and start setting up software |
 
 **Questions to discuss**
@@ -170,7 +170,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 
 ### Week 8: Part B presentation
 
-**5 April.** B116, atrium. Pin up your drawings before 13:00. They should show the work of every discipline.
+**5 April.** B116, atrium. Pin up your drawings in your allocated spot before 13:00, in the order described in the Part B assignment. They should show the work of every discipline.
 
 | Time | Place | Activity |
 |---|---|---|
