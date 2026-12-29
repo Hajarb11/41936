@@ -102,7 +102,7 @@ The sections you lead and support are in the [Part C client report](/Assignments
 
 This is a status document on the building design, covering daylight, thermal conditions, space management and the energy frame. Show clearly how you coordinated your input. The work is in progress and will change in Part D, but the more you have done now, the better your start.
 
-**Energy.** Run a whole-building IDA ICE simulation showing energy use (heating, cooling, electricity and primary energy) and that the main requirements can be met. Comment on all important input, typically:
+**Energy.** Run a whole-building IDA ICE simulation showing energy use (heating, cooling, electricity and primary energy) that the main requirements can be met. Include the energy supply and distribution system, and base the simulation on your optimisation.. Comment on all important input, typically:
 
 1. Areas
 2. U-values of the building envelope
