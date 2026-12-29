@@ -19,6 +19,6 @@ Specifically, the page examines how each major discipline on a project team cont
 
 •	[Mechanical, Electrical, and Plumbing systems engineer (MEP)](6_MEP.md)
 
-•	[Project Management (PM)](7_ProjectManagers)
+•	[Project Management (PM)](7_ProjectManagers.md)
 
 Through this interdisciplinary lens, the section demonstrates the value of advanced building design in ensuring a holistic approach to sustainability, ultimately reducing the environmental impact as reflected in the project’s LCA results.
