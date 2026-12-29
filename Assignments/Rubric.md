@@ -1,43 +1,30 @@
-# Assessment Rubric
-## Integration 
-Focus: OpenBIM models [C](Assignments/C.md#c-bim) and [D](Assignments/D.md#d-bim) and reports
+# Rubric
 
-* Collaborate with diverse members of the design team to realise **interdisciplinary design solutions** based on **systems engineering** principles that balance and integrate their own **disciplinary technical requirements** with those of the team to the satisfaction of the **project requirements**. 
-* Actively support alternative interdisciplinary design solution options to support an integrated design process that provides meaningful choices to the client and design team. 
-* Make and justify your design decisions based on the project requirements, team needs and reflection on the client, disciplinary expert and peer feedback to improve the design throughout the design process.
+## At a glance
 
-## Project 
-Focus: Client Report [C](Assignments/C.md#c-client-report) and [D](Assignments/D.md#d-client-report)
+The assessment has three equal parts. The criteria are the course [learning objectives](/LearningObjectives/index.md).
 
-* Define, monitor and evaluate their project team’s values (KPIs) in a professional manner. 
-* Strategise, track and update a design management scheme (DMS) to support team coordination and collaboration based on analysis of the project requirements. 
-* Develop, maintain and evaluate a digital benchmark building model (BBM) to assess design proposals throughout the project against analysis of the project requirements 
-* Evaluate the design models and reports from previous course cohorts to identify the challenges to balancing the project and disciplinary requirements in a complex building project.
+| Part of the grade | Focus | Learning objectives |
+|---|---|---|
+| 1/3 Integration | openBIM models and reports, in Parts [C](/Assignments/C.md#c3-bim) and [D](/Assignments/D.md#d3-bim) | [1 Collaborate with each other](/LearningObjectives/01.md)<br>[8 Evaluate alternative design solutions](/LearningObjectives/08.md)<br>[10 Justify design decisions](/LearningObjectives/10.md) |
+| 1/3 Project | Client report, in Parts [C](/Assignments/C.md#c1-client-report) and [D](/Assignments/D.md#d1-client-report): how well you meet the client's requirements and your team's KPIs | [2 Update KPIs](/LearningObjectives/02.md)<br>[3 Evaluate previous projects](/LearningObjectives/03.md)<br>[4 Design management plan](/LearningObjectives/04.md)<br>[5 Benchmark building model](/LearningObjectives/05.md) |
+| 1/3 Discipline | Consultant report, in Parts [C](/Assignments/C.md#c2-consultant-reports) and [D](/Assignments/D.md#d2-consultant-reports): how well you meet your discipline's requirements | [6 Communicate design and analysis](/LearningObjectives/06.md)<br>[7 Guide the design team](/LearningObjectives/07.md)<br>[9 Learn from openBIM](/LearningObjectives/09.md) |
 
-## Subject 
-Focus: Consultant Report [C](Assignments/C.md#c-consultant-report) and [D](Assignments/D.md#d-consultant-report)
+Your chief consultant assesses the discipline part and makes a recommendation to the assessment panel.
 
-* Model and analyse digital OpenBIM building models using computational design and disciplinary analysis tools to provide realtime guidance to the whole team throughout the design process. 
-* Communicate and investigate the building design and analysis using models, drawings, reports, diagrams, dashboards and presentations to internal and or external assessors to a professional level. 
-* Guide the building design team with technical subject reports based on disciplinary analysis to provide the scientific foundation for the 'higher level' guidance in the client report.
+## Grading levels
 
+| | Basic (2 points) | Good (3 points) | Advanced (4 points) |
+|---|---|---|---|
+| **Integration** | Most of the openBIM model, client report and consultant report show coordinated (the same) design information | All information across openBIM, client and consultant reports is coordinated, including different integrated design options. Documented design decisions are integrated and justified | **To be filled in by the course team** |
+| **Project** | Track, document and satisfy the team KPIs in the [benchmark building model](/Assignments/A.md#a2-benchmark-building-model), including the BEATS required for each part. [Design management plan](/Assignments/A.md#a3-project-plan-and-design-management-plan) completed | Compare previous projects with your own team's KPI and benchmark performance in the client report, based on openBIM analysis | Satisfy the team KPIs and produce spaces of value to the client, with particular emphasis on the quality of space. Justify and reflect on your design decisions |
+| **Discipline** | The consultant report shows that all discipline requirements are satisfied | openBIM models show that discipline and project requirements are satisfied. The client and consultant reports show that you guided the team with your expertise, and changed your design to accommodate others | You used your skills to help other disciplines achieve their goals and the project requirements as well as your own, according to the design management plan. You changed your design when others' needs changed unexpectedly, in a way that improved the project's integration |
 
-### Spaces
-We assess how well you've organized the spaces according to specifications, including accessibility by foot, bicycle, light rail, taxi, and car. We evaluate access to spaces on each floor and between floors in various scenarios: regular use, maintenance tasks, during events, and in emergencies such as fire. Additionally, we look at how effectively you've integrated different technical disciplines in the basement, shafts, ground floor, and office floors. Your adherence to BIM model requirements, including entities and LOD, is also considered.
+## How we assess spaces
 
+We look at how well you have organised the spaces according to the specifications:
 
-
-## Grading Rubric
-||Basic|Good|Advanced|
-|-|-|-|-|
-|Points|2|3|4|
-|**Integration**|The majority of OpenBIM model, client and consultant report demonstrate design information is coordinated (the same). |All Information across OpenBIM, client and consultant reports is coordinated including different integrated design options. Documented design decisions are integrated and justified |
-|**Project**|Track, document and satisfy the team [KPI]s, in the [BBM] including the Beats as required by the project stage. [DMS] Completed. |Compare previous projects to own Team’s KPI and [BBM] performance in the client report based on OpenBIM analysis. |Satisfy team KPIs and produce spaces that are of value to the client with particular emphasis on the quality of space. justify your design decisions, reflect on these.|
-|**Subject**|Consultant report demonstrates that all subject requirements are satisfied. |OpenBIM models demonstrate that subject and project requirements are satisfied and client and consultant reports evidence that you have successfully guided the team with disciplinary expertise and that you have changed your design to accommodate the needs of others. |Demonstrated application of subject skill to support other subjects to achieve their goals and the project requirements as well as their own (according to the [DMS]), supported others by changing your design to accomodate the needs of others due to unforseen circumstances, in a way that improves the integration of the project. |
-
-[Design Management Schema]:/Assignments/A.md#a4-design-management-schema
-[DMS]:/Assignments/A.md#a4-design-management-schema
-[BBM]:/Assignments/A.md#a6-benchmark-building-model
-[KPI]:/
-
-
+* Access by foot, bicycle, light rail, taxi and car
+* Access on and between floors, in regular use, maintenance, events and emergencies such as fire
+* Integration of the technical disciplines in the basement, shafts, ground floor and office floors
+* Whether the BIM model requirements are met, including entities and LOD

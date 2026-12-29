@@ -1,150 +1,121 @@
-# Part C
+# Part C: Integrate
 
-Collaborate to integrate the building systems of different disciplines to satisfy technical and design requirements.
+## At a glance
 
-Stage C starts by responding to the client feedback and integrating the chosen solution into an 'outline design'. This stage should also update the excel to check the building is on target and justify if not. This will help inform the required subject and client report assignments for stage C. 
+```{list-table}
+:header-rows: 0
+:widths: 25 75
 
-* C1 Client Report
-* C2 Consultant Reports
-* C3 BIM
-* C4 Invoice
-
-```{hint}
-Part C is your main opportunity to get feedback on your current trajectory and approach before the final 3-week period in Part D, So, make the most of it 😊. Remember to include a list of questions for your chief consultant at the end of your reports to help them focus their feedback for you.
+* - **Purpose**
+  - Respond to the client's feedback and integrate the chosen solution into an outline design
+* - **Deadline**
+  - See the [Schedule](/Schedule/index.md)
+* - **Submitted by**
+  - PM, in DTU Learn
+* - **Page limits**
+  - Consultant reports: 20 pages A4 or 13 pages A3, plus appendices
 ```
-<hr>
 
-## C1 Client Report
-The client report is a high level report including information on the:
-* Project & KPIs
+This is your main chance for feedback before the final 3-week period, so make the most of it. End each report with questions for your chief consultant. Also update the Excel file to check that the building is on target, and justify it if not.
+
+## Who does what
+
+| Deliverable | Led by | Contributes |
+|---|---|---|
+| C1 Client report | PM pulls it together | Every discipline, and it is part of the assessment |
+| C2 Consultant reports | Each discipline, its own report | Other disciplines where they helped, named as authors |
+| C3 BIM | PM coordinates the models | Every discipline, its own model |
+| C4 Invoice | PM | Every other discipline sends an invoice |
+
+What each discipline adds:
+[Architecture](/Subjects/Architecture/index.md#part-c),
+[Structure](/Subjects/Structure/index.md#part-c),
+[MEP](/Subjects/MEP/index.md#part-c),
+[Geotechnical](/Subjects/Geotech/index.md#part-c),
+[Materials / LCA](/Subjects/Materials/index.md#part-c),
+[Project management / ICT](/Subjects/PM-ICT/index.md#part-c)
+
+## Deliverables
+
+**Benchmarking values are not the same as your KPIs.** Part C also requires a set of [benchmarking values](/Workflows/BenchmarkingValues.md). Your [KPIs](/Project/index.md#kpis) are the targets your team chose in week 1.
+
+### C1 Client report
+
+A high-level report with information on:
+
+* Project and KPIs
 * Team
 * Advanced Building Design, what it is to you
-* Beats
+* BEATS
 * Site
-* Existing Building
-* Building Design
+* Existing building, including existing materials and [reuse](#reuse-of-building-and-components)
+* Building design
 * Floors
-* Spaces, entrance, auditorium, multipupose and cafe
-* Structural system inc. floor plan, loads, components, Geotechnical, Fire Safety
-* MEP, Building Systems, Hydronic Systems, basement and tech floor, confort etc.
+* Spaces: entrance, auditorium, multipurpose space and café
+* Structural system, including floor plan, loads, components, geotechnical and fire safety
+* MEP: building systems, hydronic systems, basement and technical floor, comfort
 * Facade
 * Questions for feedback
-<hr>
 
-```{information}
-This reuse information was updated on 12-06-2026 and should be used from ABD 2027 onwards
-```
+**Who leads what**
 
-### Reuse of Building and Components
+| Discipline | Leads | Supports |
+|---|---|---|
+| **Architecture** | Site, Existing building, Building design, Floors, Spaces, Facade, fire safety | |
+| **Structure** | Existing building, Structural system, Facade, fire safety | Floors |
+| **MEP** | MEP, Facade | Site (daylight and wind) |
+| **Geotechnical** | Site | Existing building (foundations), Structural system (geotechnical) |
+| **Materials / LCA** | Facade | Existing building and Building design (reuse, what is kept or new) |
+| **Project management / ICT** | Project and KPIs, BEATS, pulling the report together | |
+| **Everyone** | Team, Advanced Building Design, Questions for feedback | All sections, because this is an integrated design |
 
-Reusing existing building elements is a valuable ambition in a transformation project — but the commitment must be reflected in your design choices, LCA, and implementation decisions. **If you claim reuse, you must prove it.**
+Where a section has more than one lead, the leads share it. The PM pulls the whole report together.
 
-In practical terms, ask yourself: how will this actually work on site? For example, extracting bricks for reuse typically requires precision cutting with heavy machinery. That extraction process — including its associated emissions — must be captured in your LCA, not just the avoided production of new materials.
+### C2 Consultant reports
 
-Your report should address:
+Each consultancy delivers one report. The contents are on the discipline pages linked above.
 
-- Which materials or components are being reused, and where in the building they will go
-- How reuse will be carried out in practice — equipment, process, sequencing
-- How reuse affects structural design, architectural design, and U-values
-- The emissions associated with the extraction/recovery process
-- How reuse is integrated into your LCA — not as an assumption, but as a modelled input
+### C3 BIM
 
-Reuse must be addressed across **all relevant reports**. In the client report, this belongs in the existing materials section (section 06: Existing Building). Deeper technical justification should appear in the LCA, structural, and architectural consultant reports.
+The models are essential for the team to analyse and develop the design, and for future students to learn from. Follow the [BIM rules](/Assignments/index.md#bim). The contents of each model are on the discipline pages.
 
-> **Note:** We want to see reuse — but it must be clearly reasoned and accompanied by an action plan. Where will the material go? How does it affect performance? If you claim it, show your working.
+### C4 Invoice
 
----
+Follow the [invoice rules](/Assignments/index.md#invoices).
 
-## C2 Consultant Reports
-Each consultancy delivers a report:
+## Reuse of building and components
 
-* A4: Maximum 20 pages + appendixes
-* A3: Maximum 13 pages + appendixes
+Reuse is a valuable ambition, but it must show in your design choices, LCA and implementation. **If you claim reuse, you must prove it.** How will it work on site? For example, extracting bricks typically needs precision cutting with heavy machinery, and those emissions must be in your LCA.
 
-Each consultant should review their subject documentation to see which additional requirements are required of them.
+Address:
 
-* [Architecture Report](/Subjects/Architecture/index.md#c-consultant-report)
-* [Structure Report](/Subjects/Structure/index.md#c-consultant-report)
-* [MEP Report](/Subjects/MEP/index.md#c-consultant-report)
-* [Geotech Report](/Subjects/Geotech/index.md#c-consultant-report)
-* [Materials Report](/Subjects/Materials/index.md#c-consultant-report)
-* [PM-ICT Report](/Subjects/PM-ICT/index.md#c-consultant-report)
+* Which materials or components are reused, and where they will go
+* How reuse is carried out: equipment, process and sequence
+* How it affects structural design, architectural design and U-values
+* The emissions of extraction and recovery
+* How it is modelled in your LCA as an input, not an assumption
 
-All reports:
+| Report | What to cover |
+|---|---|
+| Client report | Existing materials, and what is retained, removed or reused |
+| Materials / LCA | Reused materials, how it works in practice, effects on performance, and the LCA |
+| Structure | Implications for load-bearing elements, connections and detailing |
+| Architecture | How reuse shapes spatial and facade decisions |
 
-* File format: One PDF document per consultancy. No other formats are accepted.
-* Note: words count should be the same on A4 and A3 format
-* File name: [YEAR]-[TEAM]-[PART]-[SUB].file
-* Example for part c consultant report for architecture in team 10: _26-10-C-ARCH.pdf_
-* Note_1: Over the limit pages will be ignored
-* Note_2: Extra information should be included & referenced to the appendixes chapter at the end of the report, placed after the reference chapter, and will in this way be taken into consideration.
-* Note_3: Pages without an author(s) will be ignored.
+## Submission checklist
 
-### Awards
+Follow the [rules for every part](/Assignments/index.md#rules-for-every-part).
 
-```{admonition} Architecture Supporting others Award
-We want you to support others solutions.
-```
+1. Client report
+2. Six consultant reports
+3. BIM models
+4. One team invoice
 
-```{admonition} Structural Innovation Award
-We want you to explore innovative structural solutions.
-```
+## Awards
 
-```{admonition} Geotechnical Innovation Award
-Renovations are challenging for renovation projects, this award shows thatyou are pushing the limits.
-```
-
-
-<hr>
-
-## C3 BIM 
-The building Information models and processes for this project are essential both for the team to progress, analyse and develop the design and future students to learn from the work you have done.
-
-* [Architecture BIM](/Subjects/Architecture/index.md#c-bim)
-* [Structure BIM](/Subjects/Structure/index.md#c-bim)
-* [MEP BIM](/Subjects/MEP/index.md#c-bim)
-* [Geotech BIM](/Subjects/Geotech/index.md#c-bim)
-* [Materials BIM](/Subjects/Materials/index.md#c-bim)
-* [PM-ICT BIM](/Subjects/PM-ICT/index.md#c-bim)
-
-https://timmcginley.github.io/41936/Assignments/A.html#a5-ict-contract
-
-* Satisfy all the requirements stated in the [ICT Agreement](/Assignments/A.md##a5-ict-contract).
-* All BIM should be submitted in **both native format (i.e. Revit) and IFC 4X3**
-* For IFC be sure to save also save the quantities and make sure that IFCSpaces have exported correctly.
-* Try and incorporate tools from the Advanced BIM class in your processs
-* Preference OpenBIM models, standards and processes at all stages of the process
-* Validate your IFC files so they conform to the schema with a schema checking tool
-* Check your IFC file conforms to the disciplinary needs using the relevant IDS
-
-```{important}
-File naming: [YR]-[TEAM]-[PART]-[SUB].file (TBC)
-
-Example for the architects in team 10 in 2026 : 26-10-C-ARCH.ifc
-```
-
-### Awards
-```{admonition} OpenBIM Award - Early Design Guidance
-This course produces great BIM, but often it is too late to be useful in the design process - we want to support you to build useful BIM early so that you can use it to better understand the challenges in your building and move towards better integrated designs and making better choices.
-```
-
-```{admonition} Computational Design Award
-We want you to embrace parametrics and smarter ways to work in this course.
-``` 
-
-```{admonition} PM Collaboration Award - Interdisciplinarity
-PMs can be nominated by their team based on how well they supported collaboration and interdisciplinarity in the team. 
-``` 
-
-
-## C4 Invoice
-PM to collect invoices from the consultants on their team and collate into a single invoice fro the team including.
-
-
-## Part C Submission
-Integrate your recommendations to the client, drawings, separate photos of sketches, and a photo of the all the drawings/sketches on the wall into a client report in PDF. File name: PartC_TeamXX
-PM to gather all documents from the team and submit them under Assignment Part C in DTU Learn before the deadline. 
-
-```{note}
-We would like to be able to reuse your work (annonymised) in teaching and research to help us design better, more sustainable buldings, by making the work available to future students. You can opt out of this by including an optout.txt saying you do not give you permisssion for the work to be used in future research or teaching along with this submission.
-```
+* **Architecture Supporting Others:** supports others' solutions.
+* **Structural Innovation:** explores innovative structural solutions.
+* **Geotechnical Innovation:** pushes the limits in a challenging renovation project.
+* **OpenBIM, Early Design Guidance:** builds useful BIM early, to understand the building's challenges and make better, more integrated choices.
+* **Computational Design:** embraces parametrics and smarter ways to work.
+* **PM Collaboration, Interdisciplinarity:** PMs nominated by their team for supporting collaboration.

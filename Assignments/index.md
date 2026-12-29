@@ -1,58 +1,71 @@
-# Assignments 
+# Assignments
 
 ```{toctree}
 :hidden:
 :glob:
 *
-*/index
 ```
 
-This page includes the assignments for each stage and the course grading criteria. These should be read alongside the course [learning objectives](/LearningObjectives).
+The course has four parts. Read them with the [learning objectives](/LearningObjectives/index.md) and the [rubric](/Assignments/Rubric.md).
 
-The course has four stages, A,B,C and D.
+| Part | What you do |
+|---|---|
+| [A Strategise](/Assignments/A.md) | Analyse and reflect on previous projects to develop a design concept |
+| [B Optioneer](/Assignments/B.md) | Identify and evaluate different approaches to satisfy your design concept |
+| [C Integrate](/Assignments/C.md) | Integrate the systems of the different disciplines to satisfy technical and design requirements |
+| [D Detail](/Assignments/D.md) | Detail and communicate the final design in technical reports and a presentation with VR |
 
-## A [Strategise](A.md)
+Each part page has the shared requirements and who does what. What each discipline adds is on its own [discipline page](/Subjects/index.md).
 
-Analyse and reflect on [previous projects] to develop a design concept.
+## Everyone designs together
 
-## B [Optioneer](B.md)
+This course is about integrated early-stage design, so the design belongs to the whole team. **It is not an architecture-led design.**
 
-Identify and evaluate different design approaches to satisfy your design concept.
+* The physical model and the benchmark building model are led by the whole team.
+* The PM pulls the client report together. Every discipline is responsible for contributing to it, and it is part of the assessment.
 
-## C [Integrate](C.md)
+## Rules for every part
 
-Integrate the building systems of different disciplines to satisfy technical and design requirements for your building.
+### Submission
 
-## D [Detail](D.md)
+* The PM gathers all documents and submits them in DTU Learn under the assignment for that part, before the deadline.
+* Name files **[YEAR]-[TEAM]-[PART]-[CONTENT]**, for example 26-10-C-ARCH.ifc or 26-10-B-Client.pdf.
+* Submit BIM in both native format, such as Revit, and **IFC 4X3**.
 
-Detail and communicate your team's final design to a variety of stakeholders in technical reports and a presentation including VR.
+### Reports
 
-# Assessment [Rubric](Rubric.md)
+* Submit one PDF per report. No other formats are accepted.
+* Pages over the limit are ignored. Put extra information in appendices after the references, and refer to it in the report.
+* A4 and A3 versions should have the same word count.
 
-Assesment is divided into 3 equal parts, Integration, Project and Subject (Discipline).
+### Authorship
 
-## Integration 
-### 1/3 Integrated design solutions and BIM models
-Focus: OpenBIM models [C](Assignments/C.md#c-bim) and [D](Assignments/D.md#d-bim) and reports
+* Pages without an author are not considered. This follows DTU's regulations.
+* If one discipline helps another, name those individuals as authors. Also mention the help in the report of the discipline that gave it.
+* For BIM, state who modelled what, including help from other disciplines.
 
-## Project 
-### 1/3 Fulfilling Client Requirements (BIM and Client Report):
-Focus: Client Report [C](Assignments/C.md#c-client-report) and [D](Assignments/D.md#d-client-report)
-The teams We evaluate how well you've met the client's requirements and your team's KPIs.
+### BIM
 
-## Subject 
-### 1/3 Subject/Technical (Subject Reports):
-Focus: Consultant Report [C](Assignments/C.md#c-consultant-report) and [D](Assignments/D.md#d-consultant-report)
+* Satisfy the requirements in your team's ICT contract.
+* Save the quantities in the IFC file, and check that IfcSpaces have exported correctly.
+* Validate your IFC files with a schema checking tool. The ICT contract should state who does this. If not, it is the person who uploads to DTU Learn.
+* Check that your IFC file meets the disciplinary needs with the relevant [IDS](/Tools/ABD-IDS.md).
+* Prefer openBIM models, standards and processes at all stages.
+* Try to use tools from the Advanced BIM class.
 
-Your teacher (Chief Consultant) assesses how well you've met the requirements outlined in the subject reports. They make their recommendation to the assessment panel.
+### Invoices
 
-# Authorship:
+* Every discipline except PM sends an invoice to its PM for the hours worked in that part.
+* Count all project hours, including team meetings and individual time. Only lecture hours are excluded.
+* Count hours per person. Two consultants working 4 hours on the same task is 8 hours.
+* Include your hourly rate and how you calculated the invoice.
+* You can use your own template, if it has the same information as the template on Learn under PM.
+* The PM collects the invoices, total hours per consultancy and work tasks into one document.
 
-## For BIM: 
-Please provide information about the modellers. It's essential to specify if individuals from one subject group or students from other subject groups have assisted.
+### Reuse of your work
 
-## For Client and Subject Reports: 
-Pages without author(s) will not be considered. This requirement aligns with DTU's regulations. If one subject assists another in tasks and contributes sections to their report, those individuals should be identified as authors. If assistance is provided by someone from a different subject group (e.g., Subject 1 assisting Subject 2), it should be mentioned in Subject 1's report that assistance was given to Subject 2 to ensure proper credit is given.
+This course is part of the circular education system. We would like to use your anonymised work in teaching and research, so that future students can learn from it. To opt out, include an optout.txt file in your submission saying that you do not give permission.
 
-# Circular Education system
-This course is part of the circular education system wherein we are trying to reuse the awesome work that you do to help other students learn and improve the overall learning experience. If you do not want your work to be made available to students in other courses to analyse (your data is anonymized) you can opt out by placing a permissions.txt file in your submission and stating that in that file that you do not give permission for your work to be analysed in future courses.
+## Assessment
+
+Integration, project and discipline each count for one third. See the [rubric](/Assignments/Rubric.md).

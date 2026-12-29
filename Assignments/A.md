@@ -1,196 +1,127 @@
-# Part A
+# Part A: Strategise
 
-> Analyse the existing building and develop strategies to address analysed client needs in a 'real' project that could be solved with detailed technical solutions in later stages.
+## At a glance
 
-<!-- 2025
-* Stage A starts the course by students collaborating on the construction of a **physical scale model (A1)**, that will act as a 'baseline building' for your team to improve on. 
-* In parallel the PMs will define the work that the whole team needs to do in the **project plan (A2)**. 
-* You will then use the building model to fill out an excel sheet that provides the **benchmark building model (A3)**.
-* This stage also includes the definition of the **Design Management Plan (DMP) (A4)** all subjects need to contribute to this to help PM to know what they need to do, but PM will coordinate and submit both the baseline building data and the DMP.
-* Finally **Part A invoices (A6)** should be submitted:
--->
-  
-<hr>
+```{list-table}
+:header-rows: 0
+:widths: 25 75
 
-## A1 Physical Building Model
-Make a model of the existing building document it with photos and then adapt it into a proposed building working in your team. We will provide limited new modelling material and encourage you to reuse the material used in the previous years.
+* - **Purpose**
+  - Analyse the existing building and develop strategies for the client's needs, to be solved in detail in later stages
+* - **Deadline**
+  - See the [Schedule](/Schedule/index.md)
+* - **Submitted by**
+  - PM, in DTU Learn
+```
 
-The model should be:
+## Who does what
 
-* Scale 1 : 100
-* Use the board you have been provided with and the previous material allocated to you.
+| Deliverable | Led by | Contributes |
+|---|---|---|
+| A1 Physical building model | Whole team | Every discipline |
+| A2 Benchmark building model | Whole team | Every discipline |
+| A3 Project plan and design management plan | PM | Every discipline sends tasks, deadlines and hours |
+| A4 Team contract and ICT contract | PM | Every discipline agrees to the contracts |
+| A5 Invoices | PM | Every other discipline sends an invoice |
+| A6 Client report | PM pulls it together | Every discipline, and it is part of the assessment |
+| A7 BIM model | PM | Every discipline sets up its software |
+| A8 IDS for consultant BIM (optional) | **To be filled in by the course team** | **To be filled in by the course team** |
 
-For this exercise you should focus on:
+The physical and benchmark models are integrated team work. They are not an architecture-led design.
+
+What each discipline adds:
+[Architecture](/Subjects/Architecture/index.md#part-a),
+[Structure](/Subjects/Structure/index.md#part-a),
+[MEP](/Subjects/MEP/index.md#part-a),
+[Geotechnical](/Subjects/Geotech/index.md#part-a),
+[Materials / LCA](/Subjects/Materials/index.md#part-a),
+[Project management / ICT](/Subjects/PM-ICT/index.md#part-a)
+
+## Deliverables
+
+### A1 Physical building model
+
+Make a model of the existing building and document it with photos. Then adapt it into your proposed building. Work at 1:100, with the board you are given and the material reused from previous years.
+
+Focus on:
 
 * Team building
-* Analysing the existing building through drawings and BIM and in person visits.
-* Analysing the Project and Client briefs
-* Understanding your role, the elements for you to focus on and the interfaces to others in the design team.
-* Learning from the previous projects
-* Satisfy the tests from the list of tests.
+* Analysing the existing building through drawings, BIM and visits
+* Analysing the project and client briefs
+* Understanding your role and your interfaces with others in the team
+* Learning from previous projects
+* Passing the tests below
 
-### Submission:
-Produce a brief report / document including photos of
-* Existing building
-* Proposed building
-* Testing of the model
-Provide descriptions for the photos compile into a single document and provide to your PM to upload to the DTU learn site with the other required documents for Part A.
+**Tests:** the structure test (wind) and the fire test (evacuating string).
 
-### A1 Tests
-* The Structure test (wind test)
-* The Fire test (Evacuating string test)
+**Submit:** one document with photos and descriptions of the existing building, the proposed building and the testing.
 
+### A2 Benchmark building model
 
-<!-- award admonitions - work in Sphyinx -->
+Based on the physical model, fill in Teams.xlsx on Microsoft Teams for both the **existing building** and your **proposed design**. This is one of the first documents the client sees, so be as accurate as possible. Give for each:
 
-```{admonition} Best Model Award
-The model that passes all the tests and gets the most sticker votes.
-```
-
-```{admonition} Early Design Integration Award
-The team that demonstrated the best interdisciplinary collaboration in the model building activity.
-```
-<hr>
-
-
-## A2 Benchmark Building Model
-Based on the construction of a physical model, fill in the supplied Excel workbook ('Teams.xlsx' on Microsoft Teams) documenting the basic properties of both the **existing building **and your **proposed design**. This is one of the first documents that the client will see so try to be as accurate as possible.
-
-### Existing Building
 * Floor area (ground and above)
-* Building Height
-* F2F Height (ground floor)
-* F2F office floor
+* Building height
+* Floor to floor height, ground floor
+* Floor to floor height, office floor
 * Total office area
 * Total desks
 
-### Proposed Design
-* Floor area (ground and above)
-* Building Height
-* F2F Height (ground floor)
-* F2F office floor
-* Total office area
-* Total desks
+Think of it in two ways:
 
-You should think of this in 2 ways:
-1. the most basic BIM you could imagine - no geometry - just the basic information for your design
-2. This gives you an idea of a design that you can use as a benchmark / baseline - can you do better? what affect would this building have on your KPIs?
+1. The most basic BIM you could imagine, with no geometry, only basic information
+2. A benchmark design. Can you do better, and how would this building affect your KPIs?
 
-It would not be possible to produce a full shared BIM model at this stage, we are more interested in the information than the geometry in the early days, if you do not have a 3D model, could you share an excel with all the features and requirements of all the stories in the building and start to think about what they might contain? 
-<hr>
+A full shared BIM model is not possible at this stage. If you have no 3D model, could you share an Excel file with the features and requirements of every storey?
 
-## A3 Project Plan and Design Management Plan
-**Primary responsible:** PM
+### A3 Project plan and design management plan
 
-PM is primarIly responsible for establishing project plan for the entire team. Each subject group has to identify the parts of the project, the associated deadlines and collaborative requirements for themselves as well as for the team across all stages (A, B, C, D) of the project and provide these to the PM in a timely manner for coordination. The project plan should describe the actual work and projected hours that is expected is needed to finish each stage of the Project. This is how you make sure that the work will be done to avoid any delays in payment from the client due to work not being done by the correct stage.
+The **project plan** describes the work and expected hours needed to finish each part (A, B, C and D). It avoids payment delays caused by unfinished work.
 
-The Design Management Plan (DMP) defines the responsibilities for all project deliverables. This should define what work you need to do. The DMP should describe the actual work which is expected for finishing the outline proposal at the end of the 13 week period. It should include a scheduled overview of activities. Examples of a plan can be found on older projects, specifically: “CES_BLD_24_06_PM_Appendix” can be found on Learn.
+The **design management plan** defines who is responsible for every deliverable. It describes the work needed for the outline proposal at the end of the 13 weeks, with a schedule of activities. See "CES_BLD_24_06_PM_Appendix" on Learn for an example.
 
+* **Every discipline** tells the PM which tasks they and others need to do, and the hours they expect to spend each week. They also document their real hours and invoice them to the PM every week.
+* **The PM** coordinates the tasks, collects the predicted weekly design cost, and tracks it throughout the project.
 
-#### Non PM Consultant Responsibilities
-* Inform their PM about the tasks they and others need to do to complete their work.
-* Document their real hours spent on the project and invoice these to PM every week.
-* Inform PM on the hours they will spend each week on the subject, based on the tasks, to help PM predict the project budget (it includes design costs)
+### A4 Team contract and ICT contract
 
-#### PM Responsibilities
-* Coordinate the tasks of the subjects and produce the design management schema.
-* Collate the weekly predicted design cost include this in the design management schema and track and document this throughout the project.
-<hr>
+* **Team contract:** the PM creates it through discussion with the team. Everyone understands the rules and signs. Submit one signed contract per team.
+* **ICT contract:** the PM completes the template on Learn and updates it throughout the project. Take particular care to define the LOD for each stage and the responsible consultant.
 
-## A4 Team Contract and ICT Contract
-This is one of the first coordination tasks for the PM.
+### A5 Invoices
 
-#### All subjects responsibilities
-* The contract applies to all subjects
-* All subjects are involved in comprehending the contracts, its rules, and team decision.
-* Agree on the form of the teams
+Follow the [invoice rules](/Assignments/index.md#invoices).
 
-#### Additional PM responsibilities
-* Submit one signed team contract per team.
-* The contract is created by the team's PM through discussion with the members of the team
-* Upload of the contract online on DTU Learn.
-<hr>  
+### A6 Client report
 
-#### PM to complete an ICT Contract for the team. 
-* A template can be found on Learn.
-* This is a living document that should be updated throughout the project. Particular care should be taken to define:
-* LOD for each stage in the project and the responsible consultant.
-<hr>
+* Give basic guidance to the client on what you found in your analysis.
+* Explain the implications of further analysis you could do.
+* Describe how you analysed the client's requirements and plan to proceed with them.
 
+### A7 BIM model
 
-## A5 Invoices
-* All non PM subjects need to submit invoices to their PM documenting the  hours work they have done for Part A.
-* All hours worked on the project such as team meetings, individual time should be included. The only hours NOT included are the lecture hours, every other hour should be counted and recorded.
-* The PM should then collect the invoices, total hours per consultancy and work tasks done into a single document that they submit with the rest of the documents. Make sure to include your hourly rates, and any calculations on how you have performed the invoice
-* You can use your own templates but it has to include the same necessary information as the found template on learn under PM. 
-* Note: The hours are counted per person so if two consultants have worked for 4 hours on the same task, then that's 8 hours to invoice. 
+* Make a simple BIM model with IfcGrid lines, coordinated by the PM.
+* Make sure every team member has the necessary software. You need a central model early in this part. If you use Revit, see [Revit collaboration](/Workflows/Revit.md).
 
-## A6 Client Report
-This report is to be coordinated among all disciplines as there are also disciplinary requirements to be included. 
-* Provide basic guidance to the client on what you have found from your analysis.
-* You should explain to them the implications of different further analysis that you could do.
-* Provide input on how you analysed and plan to proceed with the client requirements.
+### A8 IDS for consultant BIM (optional)
 
-_For more details and requirements of the assignment from your respective discipline, check the [Subject Requirements](/Subjects/index.md)_
+Produce an IDS for each consultant to help them check their models. Structure the requirements in project order.
 
-Below is a brief overview of the [subject requirements](/Subjects/index.md)_
-### Structures
-* Capacity of Existing structure (add more floors?)
-* Options for further analysis
-### MEP
-* Current HVAC systems
-* Current energy level / class
-### Materials
-* Current materials – what can be retained
-* Potential new ones where required
-### Geotech
-* Soil assumptions
-* Knowledge about foundations 
-### PM
-* Strategise how to achieve KPIs
-* Simple BIM Model
-### Architecture
-* Do the existing spaces work? 
-* Where could additional spaces fit?
+## Submission checklist
 
-## A7 BIM Model
+Follow the [rules for every part](/Assignments/index.md#rules-for-every-part). Submit PDFs named:
 
-* A simple BIM model with ifcGrid lines (PM/ICT responsible and to coordinate)
-* Ensure all team members have set up necessary software and as in the beginning of the stage you will need to set up a central model. Hence the need for the simple BIM model now. See [Revit Collaboration](/Workflows/Revit.md) if you choose to use Revit as your modelling software. 
+1. 26-[TEAM]-A-ProjectPlan
+2. 26-[TEAM]-A-TeamContract
+3. 26-[TEAM]-A-ICTContract
+4. 26-[TEAM]-A-DesignManagementPlan
+5. 26-[TEAM]-A-BenchmarkBuildingModel (online, as part of Teams.xlsx)
+6. 26-[TEAM]-A-PhysicalBuildingModel
+7. 26-[TEAM]-A-Invoices
+8. 26-[TEAM]-A-ClientReport
+9. 26-[TEAM]-A-BIM
 
-## A8 IDS for consultant BIM (Optional)
-Produce an IDS for each consultant to help them check their models. Structure the requirements so that they are in project order.
-<hr>
+## Awards
 
-
-<!-- 2025 
-This will also include user studies based on current thesis work - they will produce the model but also reports for 4 users . inlcuding fire safety 
-or maybe this goes to agile? work it out in the circular repo.
--->
-
-## Part A Submission
-PM to gather all documents from the team and submit them under Assignment Part A in DTU Learn before the deadline.
-Please upload the following files as PDFs (26 is important as it represents a year):
-1.	26-[TEAM NUMBER]-A-ProjectPlan
-2.	26-[TEAM NUMBER]-A-TeamContract
-3.	26-[TEAM NUMBER]-A-ICTContract
-4.	26-[TEAM NUMBER]-A-DesignManagementPlan
-5.	26-[TEAM NUMBER]-A-BenchmarkBuildingModel (included online as part of Teams.xlsx)
-6.	26-[TEAM NUMBER]-A-PhysicalBuildingModel
-7.	26-[TEAM NUMBER]-A-Invoices
-8.	26-[TEAM NUMBER]-A-ClientReport
-9.	26-[TEAM NUMBER]-A-BIM
-
-<!-- 2026
-add to client report
-The importance of the client analysis needs to be emphasised.,
-* input on how to analyse the requirements
-* asked to collate and submit these reframed requirements
--->
-<!-- double check the need and success of the DMS.. also remove from Learning objectives -->
-
-```{note}
-We would like to be able to reuse your work (annonymised) in teaching and research to help us design better, more sustainable buldings, by making the work available to future students. 
-You can opt out of this by including an optout.txt saying you do not give you permisssion for the work to be used in future research or teaching along with this submission.
-```
-
+* **Best Model:** passes all the tests and gets the most sticker votes.
+* **Early Design Integration:** the best interdisciplinary collaboration in the model building.
