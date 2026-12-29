@@ -1,6 +1,15 @@
 # Working together
 
 This page describes how each pair of disciplines works together. Each pair appears once, under the first discipline in the order Architecture, Structure, MEP, Geotechnical, Materials / LCA, Project management / ICT.
+| Your discipline | Jump to how you work with |
+|---|---|
+| **Architecture** | [Structure](#architecture-and-structure) · [MEP](#architecture-and-mep) · [Geotechnical](#architecture-and-geotechnical) · [Materials / LCA](#architecture-and-materials-lca) · [PM / ICT](#architecture-and-project-management-ict) |
+| **Structure** | [Architecture](#architecture-and-structure) · [MEP](#structure-and-mep) · [Geotechnical](#structure-and-geotechnical) · [Materials / LCA](#structure-and-materials-lca) · [PM / ICT](#structure-and-project-management-ict) |
+| **MEP** | [Architecture](#architecture-and-mep) · [Structure](#structure-and-mep) · [Geotechnical](#mep-and-geotechnical) · [Materials / LCA](#mep-and-materials-lca) · [PM / ICT](#mep-and-project-management-ict) |
+| **Geotechnical** | [Architecture](#architecture-and-geotechnical) · [Structure](#structure-and-geotechnical) · [MEP](#mep-and-geotechnical) · [Materials / LCA](#geotechnical-and-materials-lca) · [PM / ICT](#geotechnical-and-project-management-ict) |
+| **Materials / LCA** | [Architecture](#architecture-and-materials-lca) · [Structure](#structure-and-materials-lca) · [MEP](#mep-and-materials-lca) · [Geotechnical](#geotechnical-and-materials-lca) · [PM / ICT](#materials-lca-and-project-management-ict) |
+| **Project management / ICT** | [Architecture](#architecture-and-project-management-ict) · [Structure](#structure-and-project-management-ict) · [MEP](#mep-and-project-management-ict) · [Geotechnical](#geotechnical-and-project-management-ict) · [Materials / LCA](#materials-lca-and-project-management-ict) |
+| **Everyone** | [Fire safety](#fire-safety) |
 
 ## Architecture
 
