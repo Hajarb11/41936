@@ -12,7 +12,7 @@ Short introduction to LCA in the built environment, covering current and future 
 ## [2 Current Danish Legislation](2_CurrentDanishLegislation.md)
 Danish building legislation prior to July 1st, 2025.
 
-## [3 New Climate Legislation](3_NewClimateLegislation)
+## [3 New Climate Legislation](3_NewClimateLegislation.md)
 Danish building legislation after July 1st, 2025. 
 
 ## [4 LCA tools](4_LCATools.md)
