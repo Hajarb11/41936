@@ -29,7 +29,7 @@ This course is about integrated early-stage design, so the design belongs to the
 ### Submission
 
 * The PM gathers all documents and submits them in DTU Learn under the assignment for that part, before the deadline.
-* Name files **[YEAR]-[TEAM]-[PART]-[CONTENT]**, for example 26-10-C-ARCH.ifc or 26-10-B-Client.pdf.
+* Name files **[YEAR]-[TEAM]-[PART]-[CONTENT]**, for example 27-10-C-ARCH.ifc or 27-10-B-Client.pdf.
 * Submit BIM in both native format, such as Revit, and **IFC 4X3**.
 
 ### Reports
