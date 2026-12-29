@@ -64,7 +64,7 @@ This course is about integrated early-stage design, so the design belongs to the
 
 ### Reuse of your work
 
-This course is part of the circular education system. We would like to use your anonymised work in teaching and research, so that future students can learn from it. To opt out, include an permissions.txt file in your submission saying that you do not give permission.
+This course is part of the circular education system. We would like to use your anonymised work in teaching and research, so that future students can learn from it. To opt out, include an optout.txt or permissions.txt file in your submission saying that you do not give permission.
 
 ## Assessment
 
