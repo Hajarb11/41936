@@ -1,31 +1,45 @@
 # Advanced Building Design
 
-**Designing better, more sustainable buildings requires interdisciplinary analysis and improvement from *all* members of the design team *throughout* the design process. But this is not enough, we are engineers, we need to prove it!**
-   
-Advanced Building Design (ABD) is an interdisciplinary innovation course that has been running at DTU for 19 years and provides a collaborative, analysis based, professional design experience. We replicate real world design processes to test, improve and define new tools, processes and appraoches to design better, more sustainable buildings. Course participants learn through the seamless integration  of research, teaching and innovation supported by the [circular education system] concept.
+**Designing better, more sustainable buildings requires interdisciplinary analysis and improvement from *all* members of the design team *throughout* the design process. But this is not enough. We are engineers, we need to prove it!**
 
-## Course Features
-* Collaboration experience with peers to deliver a 'real' building design while working in one of six possible roles. 
-* Roleplay the management of a design/engineering consultancy; do the work and keep the lights on.
-* Receive mentoring from leading industry experts in design, engineering, and collaboration.
-* Engage in in-depth disciplinary sparring, discussions, and receive feedback from subject experts (Chief Consultants).
-* Apply OpenBIM Technologies to support the OpenBIM Transition in the AEC.
-* Benchmark your performance against previous years and other teams to help you design 'better' buildings.
-* Track your design progress with project [BEATS](/Project/BEATS) and 4 [KPIs](/Project/KPIs)s (Key Performance Indicators)
-* Gain practical experience applying [DGNB](/Tools/DGNB/README.md) (simplified version)
+Advanced Building Design (ABD) is an interdisciplinary innovation course that has run at DTU for 19 years. It gives you a collaborative, analysis based, professional design experience. We replicate real design processes to test, improve and define new tools, processes and approaches. You learn through the integration of research, teaching and innovation, supported by the [circular education system](https://timmcginley.github.io/Circular-Education-System/).
+
+## Find your way
+
+| I am looking for | Go to |
+|---|---|
+| The building, the client and the KPIs | [Project and client brief](/Project/index.md) |
+| What happens each week | [Schedule](/Schedule/index.md) |
+| Who to contact | [People and roles](/Roles/index.md) |
+| How to get started as a student | [Student guide](/Roles/Student.md) |
+| What to hand in, and who does what | [Assignments](/Assignments/index.md) |
+| What my discipline does | [Disciplines](/Subjects/index.md) |
+| Software, BEATS, DGNB Lite and LCA guides | [Tools and guides](/Tools/index.md) |
+| What I should learn | [Learning objectives](/LearningObjectives/index.md) |
+
+## At a glance
+
+| Question | Answer |
+|---|---|
+| **When** | The 13-week spring semester, on Monday afternoons, then the three-week June period |
+| **Who** | MSc students in Architectural Engineering and Civil Engineering at DTU. Students from other relevant disciplines are welcome to apply. See the [disciplines](/Subjects/index.md) |
+| **Size** | ~150 students in 2027 |
+| **Building** | Renovation and adaptive reuse on DTU Campus, in line with the DTU Campus Plan and the municipal development plans. See the [project](/Project/index.md) |
+
+## How it works
+
+1. In class in week 1, you bid to join a subject (discipline) and form a [company](/Roles/Company.md) within it, typically of two students.
+2. Your company then bids to join a multidisciplinary [team](/Roles/Team.md), typically of six companies. **Attending week 1 is important.**
+3. The team works through four [project stages](/Assignments/index.md) to design and develop a building proposal.
+
+## Course features
+
+* Deliver a 'real' building design with your peers, in one of six possible roles.
+* Roleplay the management of a design and engineering consultancy: do the work and keep the lights on.
+* Get mentoring from industry experts in design, engineering and collaboration.
+* Discuss your discipline in depth with subject experts (chief consultants), and get their feedback.
+* Apply openBIM technologies to support the openBIM transition in the industry.
+* Benchmark your performance against previous years and other teams.
+* Track your design with the [BEATS](/Tools/BEATS/index.md) and four [KPIs](/Project/index.md#kpis) (key performance indicators).
+* Gain practical experience with a simplified version of DGNB, [DGNB Lite](/Tools/DGNBLite.md).
 * Outstanding projects may be selected for a series of awards and experiences.
-
-## When does it run?
-The course runs during the 13-week spring semester, with classes held on Monday afternoons, and continues through the three-week June period.
-
-## Who is it for?
-The course is designed to provide MSc students in Architectural Engineering and Civil Engineering at DTU with interdisciplinary design and analysis experience. Students from other relevant disciplines are also welcome to apply., please see the available [roles] for a better idea.
-
-## How does it work?
-In 2027 the course has 150 students. 
-1. Participants choose a subject area and form a consultancy within that discipline (typically two students per consultancy)
-3. Consultancies submit a tender to join a multidisciplinary team (typically six consultancies per team).
-4. The consultancies then collaborate through four project stages to design and develop a building proposal.
-
-## What is the Building?
-In 2027, the project focuses on renovation and adaptive reuse opportunities on DTU Campus that align with both the DTU Campus Plan and the relevant municipal development plans.

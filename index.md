@@ -1,10 +1,14 @@
 ```{toctree}
 :maxdepth: 2
 :hidden:
-:glob:
 Home <self>
-*
-*/index
+Project/index
+Schedule/index
+Roles/index
+Assignments/index
+Subjects/index
+Tools/index
+LearningObjectives/index
 ```
 
 ```{include} README.md
