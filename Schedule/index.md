@@ -256,4 +256,4 @@ June is mainly team work. You can book short one-to-one meetings with your chief
 | Thursday 24 | Presentations day 2, 8:00 - 12:00, B116, aud. 82 | |
 | Friday 25 | | The final presentation file, as you presented it |
 
-Presentation slots per team: **To be filled in by the course team**. You can swap slots with another team if you both agree and tell us before 20 June.
+Presentation slots per team: **To be filled in by the course team**. You can swap slots with another team if you both agree and tell us before 18 June.
