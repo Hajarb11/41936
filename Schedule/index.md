@@ -30,7 +30,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 |---|---|---|
 | [A Strategise](/Assignments/A.md) | Weeks 1 to 4, 1 to 22 February | Week 4 |
 | [B Optioneer](/Assignments/B.md) | Weeks 5 to 8, 1 March to 5 April | Week 8 |
-| [C Integrate](/Assignments/C.md) | Weeks 9 to 13, 12 April to 12 May | See DTU Learn |
+| [C Integrate](/Assignments/C.md) | Weeks 9 to 13, 12 April to 12 May | Week 13 |
 | [D Detail](/Assignments/D.md) | June weeks 1 to 3, 4 to 24 June | June week 3 |
 
 ## Part A
