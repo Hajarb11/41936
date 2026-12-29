@@ -29,7 +29,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 |---|---|---|---|---|
 | [A Strategise](/Assignments/A.md) | 1 - 4 | 1 to 22 February | **Sunday 28 February** | [Part A](#part-a) |
 | [B Optioneer](/Assignments/B.md) | 5 - 8 | 1 March to 5 April | **Sunday 11 April** | [Part B](#part-b) |
-| [C Integrate](/Assignments/C.md) | 9 - 13 | 12 April to 12 May | **Monday 17 May** | [Part C](#part-c) |
+| [C Integrate](/Assignments/C.md) | 9 - 13 | 12 April to 12 May | **Sunday 16 May** | [Part C](#part-c) |
 | [D Detail](/Assignments/D.md) | June 1 - 3 | 4 to 24 June | **Tuesday 22 June:** reports and models. **Friday 25 June:** presentation file | [Part D](#part-d) |
 
 ## Part A
@@ -212,7 +212,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 | 13:00 - 14:30 | Discipline rooms | Chief consultant sessions, agreed between the chief consultant and the consultants |
 | 14:00 - 17:00 | Team spaces | Team time |
 
-**Hand in:** [Part C](/Assignments/C.md#submission-checklist), by Monday 17 May
+**Hand in:** [Part C](/Assignments/C.md#submission-checklist), by Sunday 16 May
 
 ## Part D
 
