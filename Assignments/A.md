@@ -111,15 +111,15 @@ Produce an IDS for each consultant to help them check their models. Structure th
 
 Follow the [rules for every part](/Assignments/index.md#rules-for-every-part). Submit PDFs named:
 
-1. 26-[TEAM]-A-ProjectPlan
-2. 26-[TEAM]-A-TeamContract
-3. 26-[TEAM]-A-ICTContract
-4. 26-[TEAM]-A-DesignManagementPlan
-5. 26-[TEAM]-A-BenchmarkBuildingModel (online, as part of Teams.xlsx)
-6. 26-[TEAM]-A-PhysicalBuildingModel
-7. 26-[TEAM]-A-Invoices
-8. 26-[TEAM]-A-ClientReport
-9. 26-[TEAM]-A-BIM
+1. 27-[TEAM]-A-ProjectPlan
+2. 27-[TEAM]-A-TeamContract
+3. 27-[TEAM]-A-ICTContract
+4. 27-[TEAM]-A-DesignManagementPlan
+5. 27-[TEAM]-A-BenchmarkBuildingModel (online, as part of Teams.xlsx)
+6. 27-[TEAM]-A-PhysicalBuildingModel
+7. 27-[TEAM]-A-Invoices
+8. 27-[TEAM]-A-ClientReport
+9. 27-[TEAM]-A-BIM
 
 ## Awards
 
