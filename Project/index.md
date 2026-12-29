@@ -76,7 +76,7 @@ In week 1, after the teams have formed, each team chooses its level for every KP
 | 03 LCA per user | Total GWP of the building / permanent desks (KPI 01) / 50 years |
 | 04 Construction cost | The cost level your team chooses. See [what to include](/Subjects/PM-ICT/index.md#cost). Work out facility management too, but leave it out of the final cost |
 
-Example for KPI 03, from Team 06 in Part C: 1,119,676 kg CO2-eq / 306 users / 50 years = 73 kg CO2-eq/user/year.
+Example for KPI 03, from Team 06 in Part C: 1,119,676 kg CO2-eq / 306 users / 50 years = 73.2 kg CO2-eq/user/year.
 
 ### Points
 
