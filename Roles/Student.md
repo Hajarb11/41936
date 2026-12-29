@@ -20,7 +20,7 @@
 
 ## Your role
 
-The course is set slightly in the future, and you are not playing a student. Look for new ways of working, rather than relying on "this is how we've always done it". Success depends on collaboration, not only on your own discipline's work.
+The course is set slightly in the future, and you are not playing a student. Look for new ways of working, rather than relying on "this is how we've always done it". Success depends on collaboration, not only on your own discipline's work. not only on your own discipline’s work. You should have expertise, experience or enthusiasm for your role, and empathy for all the other roles. Monitor the KPIs and BEATS, and produce timely, professional and accurate information based on your team’s ICT contract.
 
 It is up to you to balance three sets of requirements:
 
