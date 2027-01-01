@@ -1,5 +1,5 @@
 # LCAbyg
-The following guide aims to provide a comprehensive example of how to model an LCA calculation in LCAbyg. For this specific example LCAbyg 2023.3 (5.4.0.5) has been used. The focus of the calculation example is to serve as a guide through the steps to modelling and interpreting a building LCA. LCAbyg has its own guide which provides detailed descriptions of the software’s functions, which can be downloaded from [here](https://www.lcabyg.dk/en/usermanual/user-manual-lcabyg/).
+The following guide aims to provide a comprehensive example of how to model an LCA calculation in LCAbyg. For this specific example LCAbyg 2023.3 (5.4.0.5) has been used. The focus of the calculation example is to serve as a guide through the steps to modelling and interpreting a building LCA. LCAbyg has its own guide which provides detailed descriptions of the software’s functions, which can be downloaded from [here](https://lcabyg.dk/en/vejledning/).
 
 Please note that there is more than one way to model a building LCA, and this guide only serves as a suggested method. What matters most is that the LCA is modelled in a way that is transparent and that the result is correct.
 
