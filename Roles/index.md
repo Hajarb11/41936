@@ -16,11 +16,10 @@ To design better buildings, we need to support each other in the design process.
 | My discipline's requirements | Your chief consultant, in the table below |
 | Organisation, content, software or team coordination | Your TA first |
 | Practical and industry advice on the project | Your mentor |
-| Questions for the client | The course responsible, who is the only one who may talk with the client: **To be filled in by the course team** |
+| Questions for the client | The course responsible |
 
 ## Chief consultants
 
-These are the 2026 contacts, kept until the 2027 contacts are confirmed. Rooms are on each discipline page.
 
 | Discipline | Chief consultants | Discipline page |
 |---|---|---|
@@ -73,7 +72,7 @@ TAs are available from 13:00 to 17:00. They are the first line of help for stude
 
 ### Mentors
 
-Mentors come from industry. They choose teams based on their Part A presentation, and give professional advice, while chief consultants decide on discipline requirements. There are 3 mentor groups of about 10 students each. **Whether this group size still applies: to be filled in by the course team**
+Mentors come from industry. They choose teams based on their Part A presentation, and give professional advice, while chief consultants decide on discipline requirements.
 
 | Type | How architects and engineers work together | Examples |
 |---|---|---|
