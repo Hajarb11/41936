@@ -99,8 +99,8 @@ Current and previous building sites on DTU Lyngby Campus.
 The site boundary is the same as the existing building. All options have the same brief, and are compared in terms of sustainability, cost, time and so on.
 
 ### Building 308
+<img width="1125" height="1500" alt="entrance-north_b308" src="https://github.com/user-attachments/assets/306be9d1-b032-4400-95e6-734ee2bd05c2" />
 
-![image](https://github.com/user-attachments/assets/c3d23453-3d4c-478f-b255-17ca1d9185f4)
 
 ```{list-table}
 :header-rows: 0
