@@ -12,10 +12,6 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
   - 1 February to 12 May 2027
 * - **June period**
   - 4 to 24 June 2027
-* - **Holidays**
-  - Easter: 22 to 29 March. Ascension Day: 6 to 7 May. Whitsun: 17 May
-* - **Time**
-  - Mondays 13:00 to 17:00, unless stated
 * - **Lectures**
   - B306, auditorium 32
 * - **Team spaces**
@@ -23,7 +19,7 @@ The course runs on Monday afternoons for 13 weeks in the spring, and for three w
 * - **Discipline rooms**
   - On each [discipline page](/Subjects/index.md)
 * - **June rooms**
-  - Introduction day: B341, auditorium 21. Sessions and presentations: B116, auditorium 82. Teams: B116, rooms 16, 18 and 19
+  - Introduction day: TBD. Sessions and presentations: TBD. Teams: TBD
 ```
 | Part | Weeks | Dates in 2027 | Due | Jump to |
 |---|---|---|---|---|
